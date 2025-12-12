@@ -1,4 +1,4 @@
-# SolidMail
+# CatchMail
 
 A simple email catcher for Rails development, similar to Mailhog. It intercepts emails sent during development, stores them in memory, and provides a web interface to view, search, and filter them in real-time.
 
@@ -7,7 +7,7 @@ A simple email catcher for Rails development, similar to Mailhog. It intercepts 
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'solid_mail'
+gem 'catch_mail'
 ```
 
 And then execute:
@@ -20,10 +20,10 @@ bundle install
 
 ### Configuration
 
-The gem automatically sets the delivery method to `:solid_mail` in the development environment if it's currently set to `:smtp` (the default). If you have a custom delivery method configured, you may need to manually set it:
+The gem automatically sets the delivery method to `:catch_mail` in the development environment if it's currently set to `:smtp` (the default). If you have a custom delivery method configured, you may need to manually set it:
 
 ```ruby
-config.action_mailer.delivery_method = :solid_mail
+config.action_mailer.delivery_method = :catch_mail
 ```
 
 ### Mounting the Engine
@@ -31,12 +31,12 @@ config.action_mailer.delivery_method = :solid_mail
 In your `config/routes.rb`, mount the engine:
 
 ```ruby
-mount SolidMail::Engine => '/solid_mail'
+mount CatchMail::Engine => '/catch_mail'
 ```
 
 ### Accessing the Interface
 
-Visit `http://localhost:3000/solid_mail` to view the caught emails.
+Visit `http://localhost:3000/catch_mail` to view the caught emails.
 
 ### Features
 
@@ -78,4 +78,4 @@ To install this gem onto your local machine, run `bundle exec rake install`. To 
 
 ## Contributing
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/samydghim/solid_mail.
+Bug reports and pull requests are welcome on GitHub at https://github.com/samydghim/catch_mail.

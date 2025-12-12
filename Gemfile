@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-# Specify your gem's dependencies in solid_mail.gemspec
+# Specify your gem's dependencies in catch_mail.gemspec
 gemspec
 
 gem "irb"

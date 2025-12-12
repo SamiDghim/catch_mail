@@ -7,7 +7,7 @@ require File.expand_path('rails_app/config/application', File.dirname(__FILE__))
 
 Rails.application.initialize!
 
-require "solid_mail"
+require "catch_mail"
 
 RSpec.configure do |config|
   # Enable flags like --only-failures and --next-failure
@@ -21,6 +21,6 @@ RSpec.configure do |config|
   end
 
   config.before(:each) do
-    SolidMail::Message.delete_all
+    CatchMail::Message.delete_all
   end
 end

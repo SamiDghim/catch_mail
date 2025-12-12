@@ -1,1 +1,1 @@
-Rails.application.config.action_mailer.delivery_method = :solid_mail
+Rails.application.config.action_mailer.delivery_method = :catch_mail

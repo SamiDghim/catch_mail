@@ -1,5 +1,5 @@
 require 'rails'
-require 'solid_mail'
+require 'catch_mail'
 
 module TestApp
   class Application < Rails::Application

@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    solid_mail (0.1.0)
+    catch_mail (0.1.0)
       rails (>= 7.0)
 
 GEM
@@ -252,13 +252,13 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  catch_mail!
   irb
   mail (~> 2.8)
   rails-controller-testing
   rake (~> 13.0)
   rspec (~> 3.0)
   rspec-rails (~> 8.0)
-  solid_mail!
   sqlite3 (>= 2.1)
 
 BUNDLED WITH

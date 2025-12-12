@@ -5,16 +5,16 @@
         <h1 class="mb-3"><%= @message.subject %></h1>
         <nav aria-label="breadcrumb">
           <ol class="breadcrumb">
-            <li class="breadcrumb-item"><%= link_to "Emails", solid_mail.messages_path %></li>
+            <li class="breadcrumb-item"><%= link_to "Emails", catch_mail.messages_path %></li>
             <li class="breadcrumb-item active" aria-current="page">Email Details</li>
           </ol>
         </nav>
       </div>
       <div>
-        <%= link_to solid_mail.messages_path, class: "btn btn-outline-secondary me-2" do %>
+        <%= link_to catch_mail.messages_path, class: "btn btn-outline-secondary me-2" do %>
           <i class="fas fa-arrow-left"></i> Back
         <% end %>
-        <%= link_to solid_mail.message_path(@message), method: :delete,
+        <%= link_to catch_mail.message_path(@message), method: :delete,
                     data: { confirm: "Are you sure you want to delete this email?" },
                     class: "btn btn-outline-danger" do %>
           <i class="fas fa-trash"></i> Delete

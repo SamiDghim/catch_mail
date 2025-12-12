@@ -1,7 +1,7 @@
-module SolidMail
+module CatchMail
   class MessagesController < ApplicationController
     def index
-      all_messages = SolidMail::Message.all
+      all_messages = CatchMail::Message.all
       @messages = all_messages.sort_by(&:created_at).reverse
 
       if params[:search].present?
@@ -28,18 +28,18 @@ module SolidMail
     end
 
     def show
-      @message = SolidMail::Message.find(params[:id])
+      @message = CatchMail::Message.find(params[:id])
     end
 
     def destroy
-      @message = SolidMail::Message.find(params[:id])
+      @message = CatchMail::Message.find(params[:id])
       @message.destroy
-      redirect_to solid_mail.messages_path, notice: 'Message deleted'
+      redirect_to catch_mail.messages_path, notice: 'Message deleted'
     end
 
     def clear_all
-      SolidMail::Message.delete_all
-      redirect_to solid_mail.messages_path, notice: 'All messages cleared'
+      CatchMail::Message.delete_all
+      redirect_to catch_mail.messages_path, notice: 'All messages cleared'
     end
   end
 end

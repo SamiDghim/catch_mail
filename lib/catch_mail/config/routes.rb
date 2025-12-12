@@ -1,4 +1,4 @@
-SolidMail::Engine.routes.draw do
+CatchMail::Engine.routes.draw do
   resources :messages do
     collection do
       delete :clear_all

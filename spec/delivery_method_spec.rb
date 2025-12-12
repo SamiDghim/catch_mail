@@ -1,6 +1,6 @@
 require 'spec_helper'
 
-RSpec.describe SolidMail::DeliveryMethod do
+RSpec.describe CatchMail::DeliveryMethod do
   let(:mail) do
     Mail.new do
       from 'sender@example.com'
@@ -14,13 +14,13 @@ RSpec.describe SolidMail::DeliveryMethod do
     it 'stores the email in the database' do
       expect {
         subject.deliver!(mail)
-      }.to change { SolidMail::Message.count }.by(1)
+      }.to change { CatchMail::Message.count }.by(1)
     end
 
     it 'stores the correct email data' do
       subject.deliver!(mail)
 
-      message = SolidMail::Message.last
+      message = CatchMail::Message.last
       expect(message.from).to eq('sender@example.com')
       expect(message.to).to eq('recipient@example.com')
       expect(message.subject).to eq('Test Subject')
@@ -29,7 +29,7 @@ RSpec.describe SolidMail::DeliveryMethod do
     end
 
     it 'logs the email interception' do
-      expect(Rails.logger).to receive(:info).with(/SolidMail: Email intercepted/)
+      expect(Rails.logger).to receive(:info).with(/CatchMail: Email intercepted/)
 
       subject.deliver!(mail)
     end

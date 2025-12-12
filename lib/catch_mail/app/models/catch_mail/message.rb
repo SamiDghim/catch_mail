@@ -1,4 +1,4 @@
-module SolidMail
+module CatchMail
   class Message
     attr_accessor :id, :from, :to, :subject, :body, :raw_message, :created_at, :updated_at
 
