@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SolidMail - Email Catcher</title>
+  <%= stylesheet_link_tag "solid_mail" %>
+  <%= javascript_include_tag "solid_mail/application" %>
+  <%= csrf_meta_tags %>
+</head>
+<body class="bg-light">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="<%= solid_mail.messages_path %>">
+        <i class="fas fa-envelope"></i> SolidMail
+      </a>
+      <span class="navbar-text">
+        <%= SolidMail::Message.count %> emails caught
+      </span>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <%= yield %>
+  </div>
+</body>
+</html>

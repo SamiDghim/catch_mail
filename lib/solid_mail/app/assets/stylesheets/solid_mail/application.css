@@ -1,0 +1,113 @@
+@import "vendor/bootstrap.min.css";
+@import "vendor/fontawesome.min.css";
+
+/* SolidMail Custom Styles */
+
+.email-card {
+  transition: all 0.3s ease;
+  border-left: 4px solid #007bff;
+}
+
+.email-card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.email-subject {
+  font-weight: 600;
+  color: #333;
+  text-decoration: none;
+}
+
+.email-subject:hover {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.email-meta {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.email-body-preview {
+  color: #555;
+  line-height: 1.4;
+}
+
+.search-section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.stats-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-state i {
+  font-size: 4em;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.btn-action {
+  margin: 0 5px 5px 0;
+}
+
+.email-content {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.email-header {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.email-header h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.email-details {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.email-details dt {
+  font-weight: 600;
+  color: #495057;
+}
+
+.email-details dd {
+  margin-bottom: 8px;
+  color: #6c757d;
+}
+
+.email-body {
+  line-height: 1.6;
+  white-space: pre-wrap;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+  border: 1px solid #dee2e6;
+}

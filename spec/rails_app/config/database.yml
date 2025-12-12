@@ -1,0 +1,6 @@
+# SQLite database for testing
+test:
+  adapter: sqlite3
+  database: ":memory:"
+  pool: 5
+  timeout: 5000
